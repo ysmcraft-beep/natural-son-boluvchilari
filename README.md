@@ -2,4 +2,5 @@
 
 Natural sonning barcha boluvchilarini va ularning sonini chiqaradi.
 
-Ishga tushirish: py .\06_boluvchilar.py
+Python dasturini ishga tushirish: py .\06_boluvchilar.py
+Flowgorithm dasturida oching: 06_boluvchilar.fprg
