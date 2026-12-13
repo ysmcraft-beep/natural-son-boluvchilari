@@ -1,9 +1,5 @@
-# Natural son boluvchilari va ularning soni
+# Natural son boluvchilari
 
-Natural sonning barcha boluvchilari va ularning sonini chiqaradi.
+Natural sonning barcha boluvchilarini va ularning sonini chiqaradi.
 
-## Ishga tushirish
-
-``powershell
-py .\06_boluvchilar.py
-``n
+Ishga tushirish: py .\06_boluvchilar.py
